@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provider Profile – AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+<header class="dash-header">
+    <a href="index.html" class="logo">AMYTHA</a>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="services.html">Services</a>
+        <a href="stylists.html">Stylists</a>
+        <a href="booking.html">Book Now</a>
+        <a href="appointment.html">Appointments</a>
+        <a href="profile.html">Profile</a>
+    </nav>
+    <button id="themeToggle">🌙</button>
+</header>
+
+<section class="page-header">
+  <h1>Provider Details</h1>
+  <p>View stylist information, services and portfolio.</p>
+</section>
+
+<section class="profile-container">
+
+  <!-- Provider Header -->
+  <div class="provider-header">
+    <img id="pvImage" src="https://i.ibb.co/Yf3QK1d/avatar.png" class="profile-img">
+    <div>
+      <h2 id="pvName">Provider Name</h2>
+      <p id="pvCategory" class="text-light">Hair Specialist</p>
+      <p id="pvBio" class="bio">Short bio about the provider…</p>
+    </div>
+  </div>
+
+  <!-- Services -->
+  <div class="profile-section">
+    <h3>Services Offered</h3>
+    <ul id="pvServices" class="tag-list"></ul>
+
+    <a href="booking.html" class="cta" style="margin-top:10px;">Book Appointment</a>
+  </div>
+
+  <!-- Portfolio -->
+  <div class="profile-section">
+    <h3>Portfolio</h3>
+    <div id="pvPortfolio" class="portfolio-grid"></div>
+  </div>
+
+  <!-- Reviews -->
+  <div class="profile-section">
+    <h3>Client Reviews</h3>
+    <div id="pvReviews"></div>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2025 AMYTHA. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Load Provider Data From LocalStorage
+  const provider = JSON.parse(localStorage.getItem("selectedProvider"));
+
+  if (provider) {
+    document.getElementById("pvName").innerText = provider.name;
+    document.getElementById("pvCategory").innerText = provider.category;
+    document.getElementById("pvBio").innerText = provider.bio;
+    document.getElementById("pvImage").src = provider.photo;
+
+    // Services
+    const serviceList = document.getElementById("pvServices");
+    provider.services.forEach(s => {
+      const li = document.createElement("li");
+      li.innerText = s;
+      serviceList.appendChild(li);
+    });
+
+    // Portfolio
+    const portGrid = document.getElementById("pvPortfolio");
+    provider.portfolio.forEach(img => {
+      const image = document.createElement("img");
+      image.src = img;
+      portGrid.appendChild(image);
+    });
+
+    // Reviews
+    const rv = document.getElementById("pvReviews");
+    provider.reviews.forEach(r => {
+      rv.innerHTML += `
+        <div class="review-item">
+          <p><strong>${r.name}</strong></p>
+          <p>"${r.comment}"</p>
+          <span class="rating">${"★".repeat(r.rating)}</span>
+        </div>
+      `;
+    });
+  }
+</script>
+
+</body>
+</html>

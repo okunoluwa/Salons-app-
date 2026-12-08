@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>User Profile – AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="dash-header">
+        <a href="index.html" class="logo">AMYTHA</a>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="services.html">Services</a>
+          <a href="stylists.html">Stylists</a>
+          <a href="booking.html">Book Now</a>
+          <a href="appointment.html">Appointments</a>
+          <a href="profile.html" class="active">Profile</a>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <h1>Your Profile</h1>
+    <p>Manage your personal information and account settings.</p>
+  </section>
+
+  <!-- PROFILE CONTAINER -->
+  <section class="profile-container">
+
+    <!-- USER INFO CARD -->
+    <div class="profile-header">
+      <img id="profileImage" 
+         src="https://i.imgur.com/jQKQfK8.png"
+         alt="User Photo" 
+         class="profile-img">
+
+      <div>
+        <h2 id="profileName">Full Name</h2>
+        <p id="profileEmail" class="text-light">email@example.com</p>
+
+        <!-- Upload Button -->
+        <label for="imageUpload" class="edit-photo-btn">Change Photo</label>
+        <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+      </div>
+    </div>
+
+    <button class="edit-btn" id="editProfileBtn">Edit Profile</button>
+
+    <div class="profile-section">
+      <h3>Personal Details</h3>
+
+      <label>Full Name</label>
+      <input type="text" id="editName" placeholder="Full Name">
+
+      <label>Email</label>
+      <input type="email" id="editEmail" placeholder="Email">
+
+      <label>Phone Number</label>
+      <input type="text" id="editPhone" placeholder="Phone Number">
+
+      <label>Home Address</label>
+      <textarea id="editAddress" placeholder="Your Address"></textarea>
+
+      <button class="save-btn" id="saveProfileBtn">Save Changes</button>
+    </div>
+
+    <div class="profile-section">
+      <h3>Change Password</h3>
+
+      <label>Current Password</label>
+      <input type="password" placeholder="Current Password">
+
+      <label>New Password</label>
+      <input type="password" placeholder="New Password">
+
+      <label>Confirm New Password</label>
+      <input type="password" placeholder="Confirm New Password">
+
+      <button class="save-btn">Update Password</button>
+    </div>
+
+    <button class="logout-btn" id="logoutBtn">Logout</button>
+
+  </section>
+
+  <footer>
+    <p>© 2025 AMYTHA. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

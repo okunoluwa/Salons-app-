@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Register - AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="auth-header">
+    <a href="index.html" class="logo">AMYTHA</a>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <div class="auth-container">
+    <h2>Create Account</h2>
+    <p>Join our beauty & wellness experience</p>
+
+    <form>
+      <select id="userType">
+        <option value="" disabled selected>Select user Type </option>
+        <option value="client">Client</option>
+        <option value="provider">Salon Provider</option>
+      </select>
+
+      <input type="text" placeholder="Full Name" required>
+      <input type="email" placeholder="Email" required>
+      <input type="text" placeholder="Phone Number" required>
+      <input type="password" placeholder="Password" required>
+      <input type="password" placeholder="Confirm Password" required>
+
+      <button class="auth-btn">Register</button>
+
+      <p class="switch">Already have an account? 
+        <a href="login.html">Login</a>
+      </p>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AMYTHA. All rights reserved.</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>

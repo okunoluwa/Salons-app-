@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Appointments – AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="dash-header">
+        <a href="index.html" class="logo">AMYTHA</a>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="services.html">Services</a>
+          <a href="stylists.html">Stylists</a>
+          <a href="booking.html">Book Now</a>
+          <a href="appointment.html" class="active">Appointments</a>
+          <a href="profile.html">Profile</a>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <section>
+      <h1 class="page-title">My Appointments</h1>
+
+      <div class="card">
+        <h3>Upcoming Appointments</h3>
+        <div class="appointment-list">
+
+          <!-- Sample Appointment -->
+          <div class="appointment-item">
+            <div>
+              <h4>Haircut & Style</h4>
+              <p><strong>Date:</strong> 22 Nov 2025 – 14:00</p>
+              <p><strong>Stylist:</strong> Sarah Johnson</p>
+            </div>
+            <button class="cancel-btn">Cancel</button>
+          </div>
+
+          <div class="appointment-item">
+            <div>
+              <h4>Full Makeup Glam</h4>
+              <p><strong>Date:</strong> 25 Nov 2025 – 10:00</p>
+              <p><strong>Makeup Artist:</strong> Bella M</p>
+            </div>
+            <button class="cancel-btn">Cancel</button>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Appointment History</h3>
+        <div class="appointment-list">
+
+          <div class="appointment-item history">
+            <div>
+              <h4>Massage Therapy</h4>
+              <p><strong>Date:</strong> 10 Oct 2025 – 09:00</p>
+              <p><strong>Therapist:</strong> Mark Lee</p>
+            </div>
+            <span class="status done">Completed</span>
+          </div>
+
+          <div class="appointment-item history">
+            <div>
+              <h4>Braids (Knotless)</h4>
+              <p><strong>Date:</strong> 02 Sep 2025 – 13:00</p>
+              <p><strong>Stylist:</strong> Nomsa Styles</p>
+            </div>
+            <span class="status done">Completed</span>
+          </div>
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AMYTHA. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

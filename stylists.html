@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Stylists – AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header class="dash-header">
+        <a href="index.html" class="logo">AMYTHA</a>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="services.html">Services</a>
+          <a href="stylists.html" class="active">Stylists</a>
+          <a href="booking.html">Book Now</a>
+          <a href="appointment.html" >Appointments</a>
+          <a href="profile.html">Profile</a>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+  <!-- HEADER -->
+  <section class="page-header">
+    <h1>Our Professionals</h1>
+    <p>Choose from the best stylists, makeup artists, and beauticians.</p>
+  </section>
+
+    <!-- 🔍 Search + Filter Bar -->
+    <div class="card search-card">
+      <input type="text" id="searchName" placeholder="Search by name...">
+
+      <select id="searchService">
+        <option value="">Filter by service</option>
+        <option value="Haircut">Haircut</option>
+        <option value="Braids">Braids</option>
+        <option value="Coloring">Coloring</option>
+        <option value="Bridal Makeup">Bridal Makeup</option>
+        <option value="Photoshoot Makeup">Photoshoot Makeup</option>
+        <option value="Swedish Massage">Swedish Massage</option>
+        <option value="Deep Tissue Massage">Deep Tissue Massage</option>
+      </select>
+
+      </div>
+
+    <div id="providersList" class="providers-grid"></div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AMYTHA. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

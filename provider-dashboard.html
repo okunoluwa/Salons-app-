@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provider Dashboard - AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header class="dash-header">
+        <a href="index.html" class="logo">AMYTHA</a>
+        <nav>
+            <a href="provider-dashboard.html" class="active">Dashboard</a>
+            <a href="provider-profile.html">My Profile</a>
+            <a href="provider-services.html">My Services</a>
+            <a href="provider-appointments.html">Appointments</a>
+            <a href="login.html" onclick="logout()">Logout</a>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <section class="dash-content">
+
+     <!-- Welcome Section -->
+    <section class="welcome-box">
+      <h2>Welcome Back, provider 👋</h2>
+    </section>
+    
+
+    <!-- Provider Quick Info -->
+    <div class="card">
+      <h3>Your Stats</h3>
+      <p><strong>Today's Bookings:</strong> 4</p>
+      <p><strong>Total Clients:</strong> 38</p>
+      <p><strong>Rating:</strong> ⭐ 4.8</p>
+    </div>
+
+    <!-- Next Appointment -->
+    <div class="card">
+      <h3>Next Appointment</h3>
+      <p><strong>Client:</strong> Sarah M.</p>
+      <p><strong>Service:</strong> Hair Styling</p>
+      <p><strong>Time:</strong> 2:30 PM</p>
+      <button class="cta">View Details</button>
+    </div>
+
+    <!-- Manage Services -->
+    <div class="card">
+      <h3>Manage Services</h3>
+      <p>Add or edit services you offer.</p>
+      <a href="provider-services.html" class="cta">Manage</a>
+    </div>
+
+    <!-- Earnings -->
+    <div class="card">
+      <h3>Earnings Overview</h3>
+      <p><strong>This Week:</strong> R1,200</p>
+      <p><strong>This Month:</strong> R4,800</p>
+      <p><strong>Total:</strong> R22,400</p>
+    </div>
+
+  </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 AMYTHA. All rights reserved.</p>
+    </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

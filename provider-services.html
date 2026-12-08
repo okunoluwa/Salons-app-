@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provider Services</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="dash-header">
+        <a href="index.html" class="logo">AMYTHA</a>
+        <nav>
+            <a href="provider-dashboard.html">Dashboard</a>
+            <a href="provider-profile.html">My Profile</a>
+            <a href="provider-services.html" class="active">My Services</a>
+            <a href="provider-appointments.html">Appointments</a>
+            <a href="login.html" onclick="logout()">Logout</a>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+  <section class="dash-content">
+
+    <!-- Welcome Section -->
+    <section class="welcome-box">
+       <h2>My Services</h2>
+    </section>
+
+    <!-- Add New Service -->
+    <div class="card">
+      <h3>Add New Service</h3>
+      <input type="text" id="serviceName" placeholder="Service Name">
+      <input type="text" id="servicePrice" placeholder="Price (R)">
+      <button id="addServiceBtn" class="cta">Add Service</button>
+    </div>
+
+    <!-- List of Services -->
+    <div class="card">
+      <h3>My Services</h3>
+      <ul id="servicesList" class="service-list">
+        <!-- Dynamically filled with JS -->
+      </ul>
+    </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 AMYTHA. All rights reserved.</p>
+    </footer>
+
+  <script src="js/main.js"></script>
+
+</body>
+</html>

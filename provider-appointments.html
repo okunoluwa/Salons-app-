@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Provider Appointments</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+   <header class="dash-header">
+        <a href="index.html" class="logo">AMYTHA</a>
+        <nav>
+            <a href="provider-dashboard.html">Dashboard</a>
+            <a href="provider-profile.html" >My Profile</a>
+            <a href="provider-services.html">My Services</a>
+            <a href="provider-appointments.html" class="active">Appointments</a>
+            <a href="login.html" onclick="logout()">Logout</a>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <section class="dash-content">
+
+    <section class="welcome-box">
+      <h2>My Appointments</h2>
+    </section>
+
+    <!-- Upcoming Appointments -->
+    <div class="card">
+      <h3>Upcoming Appointments</h3>
+      <ul id="appointmentsList" class="appointments-list">
+        <!-- JS will populate this -->
+      </ul>
+    </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2025 AMYTHA. All rights reserved.</p>
+    </footer>
+
+  <script src="js/main.js"></script>
+
+
+</body>
+</html>

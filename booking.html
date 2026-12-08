@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book Appointment – AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+    <!-- NAVBAR -->
+    <header class="dash-header">
+        <a href="index.html" class="logo">AMYTHA</a>
+        <nav>
+          <a href="dashboard.html">Dashboard</a>
+          <a href="services.html">Services</a>
+          <a href="stylists.html">Stylists</a>
+          <a href="booking.html" class="active">Book Now</a>
+          <a href="appointment.html" >Appointments</a>
+          <a href="profile.html">Profile</a></li>
+        </nav>
+        <button id="themeToggle">🌙</button>
+    </header>
+
+  <!-- BOOKING HEADER -->
+  <section class="page-header">
+    <h1>Book Appointment</h1>
+    <p>Select your service, stylist, date and time.</p>
+  </section>
+
+  <!-- BOOKING CONTAINER -->
+  <section class="booking-container">
+
+    <!-- SELECT SERVICE -->
+    <div class="booking-card">
+      <h2>Select Service</h2>
+      <select id="serviceSelect">
+        <option value="">-- choose a service --</option>
+        <option>Haircut & Styling</option>
+        <option>Bridal Makeup</option>
+        <option>Manicure & Pedicure</option>
+        <option>Relaxing Massage</option>
+      </select>
+    </div>
+
+    <!-- SELECT STYLIST -->
+    <div class="booking-card">
+      <h2>Select Stylist</h2>
+      <select id="stylistSelect">
+        <option value="">-- choose a stylist --</option>
+        <option>Sarah Johnson</option>
+        <option>Emily Rose</option>
+        <option>Lisa Martins</option>
+        <option>Daniel Cooper</option>
+      </select>
+    </div>
+
+    <!-- SELECT DATE -->
+    <div class="booking-card">
+      <h2>Select Date</h2>
+      <input type="date" id="dateSelect">
+    </div>
+
+    <!-- SELECT TIME -->
+    <div class="booking-card">
+      <h2>Select Time</h2>
+      <div class="time-grid">
+        <button class="time-btn">09:00</button>
+        <button class="time-btn">10:00</button>
+        <button class="time-btn">11:00</button>
+        <button class="time-btn">12:00</button>
+        <button class="time-btn">13:00</button>
+        <button class="time-btn">14:00</button>
+        <button class="time-btn">15:00</button>
+        <button class="time-btn">16:00</button>
+      </div>
+    </div>
+
+    <!-- BOOKING SUMMARY -->
+    <div class="booking-summary">
+      <h2>Summary</h2>
+      <p><strong>Service:</strong> <span id="summaryService">None</span></p>
+      <p><strong>Stylist:</strong> <span id="summaryStylist">None</span></p>
+      <p><strong>Date:</strong> <span id="summaryDate">None</span></p>
+      <p><strong>Time:</strong> <span id="summaryTime">None</span></p>
+      <button id="confirmBooking" class="confirm-btn">Confirm Booking</button>
+    </div>
+
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AMYTHA. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

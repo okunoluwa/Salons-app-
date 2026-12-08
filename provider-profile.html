@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Provider Profile - AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="dash-header">
+    <a href="index.html" class="logo">AMYTHA</a>
+    <nav>
+      <a href="provider-dashboard.html">Dashboard</a>
+      <a href="provider-profile.html" class="active">My Profile</a>
+      <a href="provider-services.html">My Services</a>
+      <a href="provider-appointments.html">Appointments</a>
+      <a href="login.html" onclick="logout()">Logout</a>
+    </nav>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <section class="dash-content">
+
+    <section class="welcome-box">
+      <h2>My Profile</h2>
+    </section>
+
+    <div class="card profile-card" style="display:grid; gap:12px;">
+      <div class="flex">
+        <img id="providerProfilePic" src="https://i.ibb.co/Yf3QK1d/avatar.png" class="profile-avatar" alt="Profile">
+        <div>
+          <h2 id="providerName">Provider Name</h2>
+          <p id="providerTitle" class="small">Profession / Title</p>
+          <p id="providerLocation" class="small">Location</p>
+          <div style="margin-top:8px;">
+            <button class="cta" id="openEditModal">Edit Profile</button>
+            <button class="cta" id="openServicesEditor">Edit Services</button>
+            <button class="cta" id="openPortfolioManager">Manage Portfolio</button>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h4>About</h4>
+        <p id="providerAbout">Short bio about yourself...</p>
+      </div>
+
+      <div class="analytics-grid" style="margin-top:6px;">
+        <div class="stat">
+          <div class="mini">This Week</div>
+          <div id="statWeek" style="font-size:20px; font-weight:700;">R0</div>
+        </div>
+        <div class="stat">
+          <div class="mini">This Month</div>
+          <div id="statMonth" style="font-size:20px; font-weight:700;">R0</div>
+        </div>
+        <div class="stat">
+          <div class="mini">Total Earnings</div>
+          <div id="statTotal" style="font-size:20px; font-weight:700;">R0</div>
+        </div>
+        <div class="stat">
+          <div class="mini">Avg Rating</div>
+          <div id="statRating" style="font-size:20px; font-weight:700;">0 ★</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Services -->
+    <div class="card">
+      <div class="space-between">
+        <h3>Services Offered</h3>
+        <button class="cta" id="addServiceBtn">Add Service</button>
+      </div>
+      <ul id="servicesList" class="services-list" style="margin-top:12px;"></ul>
+    </div>
+
+    <!-- Portfolio -->
+    <div class="card">
+      <div class="space-between">
+        <h3>Portfolio</h3>
+        <div>
+          <input type="file" id="portfolioUpload" accept="image/*" multiple style="display:none">
+          <button class="cta" id="uploadPortfolioBtn">Upload Photos</button>
+        </div>
+      </div>
+      <div id="portfolioGrid" class="portfolio-grid" style="margin-top:12px;"></div>
+    </div>
+
+    <!-- Reviews -->
+    <div class="card">
+      <h3>Client Reviews</h3>
+      <div style="display:flex; gap:12px; align-items:center; margin-bottom:12px;">
+        <div style="font-size:28px; font-weight:700;" id="avgRating">0.0</div>
+        <div>
+          <div class="small">based on <span id="reviewsCount">0</span> reviews</div>
+          <div id="ratingBars" style="margin-top:6px;"></div>
+        </div>
+      </div>
+      <ul id="reviewsList" class="reviews-list"></ul>
+    </div>
+
+  </section>
+
+  <!-- EDIT PROFILE MODAL -->
+  <div id="editModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <h2>Edit Profile</h2>
+
+      <label>Full Name</label>
+      <input type="text" id="modalName">
+
+      <label>Title / Profession</label>
+      <input type="text" id="modalTitle">
+
+      <label>Location</label>
+      <input type="text" id="modalLocation">
+
+      <label>About</label>
+      <textarea id="modalAbout"></textarea>
+
+      <label>Change Profile Picture</label>
+      <input type="file" id="modalPicInput" accept="image/*">
+
+      <div style="margin-top:12px; display:flex; gap:8px; justify-content:flex-end;">
+        <button class="cta" id="saveProfileBtnModal">Save</button>
+        <button class="cta danger" id="closeModalBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICE EDITOR MODAL -->
+  <div id="serviceModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <h2 id="serviceModalTitle">Add Service</h2>
+
+      <label>Service Name</label>
+      <input type="text" id="serviceName">
+
+      <label>Duration (mins)</label>
+      <input type="number" id="serviceDuration">
+
+      <label>Price (R)</label>
+      <input type="text" id="servicePrice">
+
+      <div style="margin-top:12px; display:flex; gap:8px; justify-content:flex-end;">
+        <button class="cta" id="saveServiceBtn">Save</button>
+        <button class="cta danger" id="cancelServiceBtn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORTFOLIO MANAGER MODAL -->
+  <div id="portfolioModal" class="modal hidden" aria-hidden="true">
+    <div class="modal-content">
+      <h2>Manage Portfolio</h2>
+      <input type="file" id="portfolioInputModal" accept="image/*" multiple>
+      <div id="portfolioPreviewModal" style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap;"></div>
+
+      <div style="margin-top:12px; display:flex; gap:8px; justify-content:flex-end;">
+        <button class="cta" id="savePortfolioModal">Save</button>
+        <button class="cta danger" id="closePortfolioModal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 AMYTHA. All rights reserved.</p>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

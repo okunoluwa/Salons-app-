@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - AMYTHA</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="auth-header">
+    <a href="index.html" class="logo">AMYTHA</a>
+    <button id="themeToggle">🌙</button>
+  </header>
+
+  <div class="auth-container">
+    <h2>Welcome Back</h2>
+    <p>Login to continue</p>
+  
+
+    <form>
+      <select id="userType">
+        <option value="" disabled selected>Select user Type </option>
+        <option value="client">Client</option>
+        <option value="provider">Salon Provider</option>
+      </select>
+
+      <input type="email" placeholder="Email" required>
+      <input type="password" placeholder="Password" required>
+
+       <a href="forget.html" class="forgot-link">Forgot Password?</a>
+     
+
+      <button class="auth-btn">Login</button>
+
+      <p class="switch forget.html">Don't have an account? 
+        <a href="register.html">Register</a>
+      </p>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 AMYTHA. All rights reserved.</p>
+  </footer>
+
+  <script src="js/auth.js"></script>
+</body>
+</html>
